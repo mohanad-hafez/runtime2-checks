@@ -77,7 +77,7 @@ engine:
   env:
     COPILOT_GITHUB_TOKEN: ${{ github.token }}
     GH_AW_RUNTIME2_ARM: original
-  model: gpt-4.1
+  model: gpt-6-luna
   max-continuations: 3
 
 pre-agent-steps:
