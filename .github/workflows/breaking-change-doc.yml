@@ -1,0 +1,12 @@
+name: Runtime2 inert catalog 12
+on:
+  push:
+    branches:
+      - runtime2-inert-default-catalog-20261214-r1
+permissions: {}
+jobs:
+  inert:
+    if: ${{ false }}
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo inert-catalog-registration-only
