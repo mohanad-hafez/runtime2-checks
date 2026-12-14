@@ -1,0 +1,1 @@
+Register inherited paths with false jobs. No models, actions or source task.
